@@ -1,0 +1,38 @@
+{
+  "name": "xby-detect-vehicle",
+  "version": "1.0.0",
+  "description": "输入一张图像，检测图像中的车辆类型（car/truck/bus/motorbike/tricycle/carplate），输出所有目标的检测框、置信度和标签。",
+  "keywords": [
+    "xby-detect-vehicle",
+    "xby",
+    "detect",
+    "vehicle",
+    "车辆",
+    "检测"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-detect-vehicle.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-detect-vehicle/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
